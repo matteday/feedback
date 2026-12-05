@@ -1,0 +1,29 @@
+title: "[想法] "
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        发帖前先搜一搜，已有相同想法就点 👍 投票。Search first and upvote 👍 an existing idea if you find one. 同じ提案があれば 👍 で投票してください。
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题 · What problem would this solve · 解決したいこと
+      description: 说说你在什么场景下遇到不方便 / Describe the situation / どんな場面で困っているか
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法 · Your idea · アイデア
+      description: 可以附上草图或照片 / Sketches and photos welcome / スケッチや写真も歓迎です
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备型号 · Device · デバイス
+      options:
+        - M5Stack PaperS3
+        - MindReset Read Pico
+        - 都适用 · Both · 両方

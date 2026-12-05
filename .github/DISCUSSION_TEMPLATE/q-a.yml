@@ -1,0 +1,17 @@
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看看 [使用帮助](https://matteday.com/help) 和 [烧录常见问题](https://github.com/matteday/feedback/tree/main/faq)。问题解决后请把最有帮助的回复标为答案，方便后来的人搜到。Please mark the helpful reply as the answer. 解決したら役立った返信を「回答」にしてください。
+  - type: input
+    id: firmware
+    attributes:
+      label: 固件版本 · Firmware version · ファームウェアのバージョン
+      placeholder: fw-v4.5.0
+  - type: textarea
+    id: question
+    attributes:
+      label: 你的问题 · Your question · 質問内容
+    validations:
+      required: true

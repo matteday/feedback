@@ -1,0 +1,14 @@
+title: "[晒桌面] "
+body:
+  - type: textarea
+    id: photo
+    attributes:
+      label: 照片 · Photo · 写真
+      description: 拍一张你的桌面，记得避开屏幕上的私人日程 / Mind any private calendar entries on screen / 画面上の個人的な予定に注意してください
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: 说两句 · Tell us about it · ひとこと
+      description: 你怎么用 MatteDay、用了哪些功能 / How you use it / どんなふうに使っているか

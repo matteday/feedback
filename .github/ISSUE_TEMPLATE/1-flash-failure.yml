@@ -1,0 +1,113 @@
+name: 烧录失败 · Flashing failed · 書き込み失敗
+description: 在 matteday.com/flash 网页烧录失败 / The web installer failed / Web 書き込みが失敗した
+title: "[Flash] "
+labels: ["flashing", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        先看 [烧录常见问题](https://github.com/matteday/feedback/blob/main/faq/flashing.zh-CN.md) · [Flashing FAQ](https://github.com/matteday/feedback/blob/main/faq/flashing.en.md) · [書き込み FAQ](https://github.com/matteday/feedback/blob/main/faq/flashing.ja.md)
+
+        从烧录页面的失败提示点进来时，下面几项已自动填好，核对一下即可。
+        Opened from the installer's error card? Most fields below are already filled in.
+        書き込みページのエラー表示から開いた場合、下の項目は自動で入力されています。
+
+        ⚠️ 截图和日志里的 MAC 地址、设备 ID 请打码。Please blur MAC addresses and device IDs. MAC アドレスとデバイス ID は隠してください。
+
+  - type: input
+    id: report_id
+    attributes:
+      label: 报告编号 · Report ID · レポート番号
+      description: 失败提示里显示的 FL- 编号，没有可留空 / The FL- code on the error card, if any / エラー表示の FL- 番号（なければ空欄）
+      placeholder: FL-7K3Q9P
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备型号 · Device · デバイス
+      options:
+        - M5Stack PaperS3
+        - MindReset Read Pico
+        - 其他 · Other · その他
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: 要安装的固件版本 · Firmware being installed · 書き込むバージョン
+      description: 烧录页右上角版本选择框里的版本 / Shown in the version picker / バージョン選択欄に表示
+      placeholder: fw-v4.5.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install_method
+    attributes:
+      label: 安装方式 · Install method · インストール方法
+      options:
+        - 标准升级（程序 + 字库）· Standard update · 標準アップデート
+        - 极速升级（仅程序）· Quick update · クイックアップデート
+        - 安装 MatteDay（程序 + 字库）· Install MatteDay · MatteDay をインストール
+        - 全新安装（清空设备）· Clean install · クリーンインストール
+        - 不确定 · Not sure · わからない
+
+  - type: input
+    id: browser_os
+    attributes:
+      label: 浏览器与系统 · Browser & OS · ブラウザと OS
+      placeholder: Chrome 131 / macOS 15.2
+    validations:
+      required: true
+
+  - type: input
+    id: error_code
+    attributes:
+      label: 错误码 · Error code · エラーコード
+      description: 失败提示里的英文代码，没有可留空 / The code shown on the error card / エラー表示のコード
+      placeholder: PORT_BUSY
+
+  - type: dropdown
+    id: device_state
+    attributes:
+      label: 设备现在怎样 · Device right now · 現在のデバイスの状態
+      options:
+        - 还能正常开机使用 · Still boots normally · 普通に起動する
+        - 停在旧画面，按电源键没反应 · Stuck on the old screen · 前の画面のまま反応しない
+        - 黑屏或白屏，无法开机 · Blank, won't boot · 真っ白/真っ黒で起動しない
+        - 不确定 · Not sure · わからない
+    validations:
+      required: true
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: 发生了什么 · What happened · 何が起きたか
+      description: 在哪一步失败、试过哪些办法（换线、换 USB 口、用慢速重试…）/ Which step failed and what you tried / どのステップで失敗し、何を試したか
+      placeholder: |
+        第 3 步写入字库到 37% 时断开，换了数据线和慢速重试，还是一样。
+    validations:
+      required: true
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 报错截图 · Screenshots · スクリーンショット
+      description: 把截图拖进来（失败提示 + 设备屏幕照片都欢迎）/ Drag images here / 画像をドラッグしてください
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: 诊断信息 · Diagnostics · 診断情報
+      description: 烧录页「复制诊断信息」得到的内容，粘贴前请检查是否含 MAC 地址 / Paste from "Copy diagnostics"; check for MAC addresses first / 「診断情報をコピー」の内容を貼り付け（MAC アドレスに注意）
+      render: text
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 · Checklist · 確認
+      options:
+        - label: 我看过烧录常见问题 · I read the Flashing FAQ · 書き込み FAQ を読みました
+          required: true
+        - label: 我已打码 MAC 地址、设备 ID 等信息 · I removed MAC addresses and device IDs · MAC アドレス等を隠しました
+          required: true

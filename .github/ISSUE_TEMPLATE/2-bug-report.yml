@@ -1,0 +1,82 @@
+name: 报告问题 · Bug report · 不具合を報告
+description: 设备或网站用着出了问题 / Something is wrong on the device or website / デバイスや Web サイトの不具合
+title: "[Bug] "
+labels: ["bug", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ⚠️ 不要贴 Wi-Fi 密码、API 令牌、日历订阅链接、配对码、设备 ID。Never post passwords, API tokens, calendar URLs, pairing codes or device IDs. パスワード・API トークン・カレンダー URL・ペアリングコード・デバイス ID は貼らないでください。
+
+  - type: dropdown
+    id: device
+    attributes:
+      label: 设备型号 · Device · デバイス
+      options:
+        - M5Stack PaperS3
+        - MindReset Read Pico
+        - 其他 · Other · その他
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: 固件版本 · Firmware version · ファームウェアのバージョン
+      description: 设置 › 关于 MatteDay / Settings › About MatteDay / 設定 › MatteDay について
+      placeholder: fw-v4.5.0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪个功能 · Feature · 機能
+      options:
+        - 桌面 / 待机 · Desktop / Standby · デスクトップ / 待機
+        - 日程与提醒 · Calendar & reminders · 予定とリマインダー
+        - 任务 · Tasks · タスク
+        - 行情 · Stocks · 株価
+        - 阅读 · Reader · リーダー
+        - 番茄钟 · Focus · 集中タイマー
+        - 状态牌 · Status sign · 在席ボード
+        - Wi-Fi / 同步 · Wi-Fi / Sync · Wi-Fi / 同期
+        - 手机配置 / 电脑配置 · Phone / computer setup · スマホ設定 / PC 設定
+        - 官网 · Website · Web サイト
+        - 其他 · Other · その他
+    validations:
+      required: true
+
+  - type: input
+    id: browser_os
+    attributes:
+      label: 浏览器与系统（网页问题才填）· Browser & OS (web issues only) · ブラウザと OS（Web の問題のみ）
+      placeholder: Safari / iOS 18.2
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: 发生了什么 · What happened · 何が起きたか
+      description: 你做了什么、期望看到什么、实际看到什么 / Steps, expected, actual / 手順・期待した結果・実際の結果
+      placeholder: |
+        1. 打开任务页
+        2. 勾掉一条任务
+        期望：Todoist 里标为已完成
+        实际：屏幕勾掉了，Todoist 里没变
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: 出现频率 · How often · 頻度
+      options:
+        - 每次都会 · Every time · 毎回
+        - 偶尔 · Sometimes · ときどき
+        - 只出现过一次 · Once · 一度だけ
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: 截图或照片 · Screenshots / photos · スクリーンショット・写真
+      description: 墨水屏问题请直接拍屏幕照片 / For screen issues, a photo of the device helps most / 画面の問題は実機の写真が一番役立ちます

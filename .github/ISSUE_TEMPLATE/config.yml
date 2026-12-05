@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 💡 功能建议 · Feature ideas · 機能リクエスト
+    url: https://github.com/matteday/feedback/discussions/categories/ideas
+    about: 新功能请发到 Discussions › Ideas，大家可以投票 / Post ideas in Discussions so others can upvote / Discussions の Ideas に投稿してください
+  - name: ❓ 提问 · Ask a question · 質問する
+    url: https://github.com/matteday/feedback/discussions/categories/q-a
+    about: 不确定是不是 bug？先来问答区 / Not sure it's a bug? Ask in Q&A / 不具合か分からない場合は Q&A へ
+  - name: 📖 使用帮助 · Help & guides · ガイド
+    url: https://matteday.com/help
+    about: 官网上的设置方法与常见问题 / Setup guides and FAQ on the website / Web サイトの設定方法とよくある質問
+  - name: 🔒 隐私与安全 · Privacy & security · プライバシーとセキュリティ
+    url: mailto:privacy@matteday.com
+    about: 涉及隐私或安全漏洞请发邮件，不要公开发帖 / Email us instead of posting publicly / 公開せずメールでご連絡ください
