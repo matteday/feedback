@@ -10,5 +10,5 @@ contact_links:
     url: https://matteday.com/help
     about: 官网上的设置方法与常见问题 / Setup guides and FAQ on the website / Web サイトの設定方法とよくある質問
   - name: 🔒 隐私与安全 · Privacy & security · プライバシーとセキュリティ
-    url: mailto:privacy@matteday.com
-    about: 涉及隐私或安全漏洞请发邮件，不要公开发帖 / Email us instead of posting publicly / 公開せずメールでご連絡ください
+    url: https://matteday.com/privacy
+    about: 请勿公开发帖，发邮件到 privacy@matteday.com / Don't post publicly, email privacy@matteday.com / 公開せず privacy@matteday.com へメール
